@@ -1,2 +1,2 @@
-#  ignore all .py files
-*.py
+# ignore all .html files
+*.html
