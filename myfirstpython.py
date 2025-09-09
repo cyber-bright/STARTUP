@@ -1,4 +1,4 @@
 print ("hello world from python ")
 print ("bright ")
-print ("future")
-print ("ahead")
+
+print (5 + 5)
